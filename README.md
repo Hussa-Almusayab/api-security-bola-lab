@@ -6,7 +6,7 @@ An educational lab based on my workshop **"Securing Digital Bridges"**. **For lo
 **Broken Object Level Authorization (OWASP API1):** The API verifies that you are authenticated (logged in), but fails to check whether the requested object (order, invoice, file) actually belongs to you.
 
 ## Setup & Run the Vulnerable Version
-    git clone https://github.com
+    git clone https://github.com/Hussa-Almusayab/api-security-bola-lab.git
     cd api-security-bola-lab
     pip install -r requirements.txt
     python vulnerable/app.py
